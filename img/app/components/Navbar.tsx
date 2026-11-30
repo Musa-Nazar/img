@@ -13,16 +13,22 @@ const Navbar: React.FC = () => {
   };
 
   const xml: React.ReactNode = (
-    <header className="fixed top-0 left-0 right-0 w-full z-50 bg-surface/95 backdrop-blur-xl border-b border-surface-container-high shadow-[0_1px_8px_rgba(0,0,0,0.03)] transition-all">
-      <div className="h-20 w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+    <header className="sticky top-0 left-0 right-0 w-full z-50 bg-surface/95 backdrop-blur-xl border-b border-surface-container-high shadow-[0_1px_8px_rgba(0,0,0,0.03)] transition-all">
+      <div className="py-2 lg: py-0 lg:h-20 w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
         {/* <!-- Brand Logo --> */}
         <Link
-          className="flex items-center gap-3 group text-left shrink-0"
+          className="flex items-center gap-2 lg:gap-3 group text-left shrink-0"
           data-path="home"
           href="#"
         >
-          <div className="w-10 h-10 rounded-xl  text-on-primary flex items-center justify-center  shrink-0 transition-transform group-hover:scale-105">
-            <Image src="/img_logo.png" alt="logo" width={40} height={40} />
+          <div className="w-8 h-8 lg:w-10 lg:h-10 rounded-xl  text-on-primary flex items-center justify-center  shrink-0 transition-transform group-hover:scale-105">
+            <Image
+              src="/img_logo.png"
+              alt="logo"
+              width={40}
+              height={40}
+              className="w-full h-full"
+            />
           </div>
           <div className="flex flex-col">
             <span className="font-headline-sm text-lg sm:text-headline-sm text-primary group-hover:text-primary-container transition-colors leading-tight font-semibold">

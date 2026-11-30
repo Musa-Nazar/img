@@ -66,7 +66,7 @@ export const metadata: Metadata = {
 
 const page = () => {
   return (
-    <main className="w-full pt-20 bg-surface min-h-screen">
+    <main className="w-full bg-surface min-h-screen">
       <div className="flex flex-col w-full">
         <Hero />
         <ReasonPreview />
