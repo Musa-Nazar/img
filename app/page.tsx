@@ -1,10 +1,10 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/homepage/Hero";
-import ReasonPreview from "./components/homepage/ReasonPreview";
-import StepsPreview from "./components/homepage/StepsPreview";
-import ForecastPreview from "./components/homepage/ForecastPreview";
-import EvidencePreview from "./components/homepage/EvidencePreview";
-import UpcomingAgenda from "./components/homepage/UpcomingAgenda";
+import Navbar from "../components/Navbar";
+import Hero from "../components/homepage/Hero";
+import ReasonPreview from "../components/homepage/ReasonPreview";
+import StepsPreview from "../components/homepage/StepsPreview";
+import ForecastPreview from "../components/homepage/ForecastPreview";
+import EvidencePreview from "../components/homepage/EvidencePreview";
+import UpcomingAgenda from "../components/homepage/UpcomingAgenda";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
