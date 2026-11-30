@@ -59,7 +59,7 @@ const Hero: React.FC = () => {
           </div>
           <Link
             className="min-h-[48px] px-4 py-2 rounded-lg bg-primary/10 hover:bg-primary hover:text-on-primary text-primary transition-all flex items-center justify-center gap-2 font-label-md font-semibold border border-primary/20 shrink-0"
-            href="#evidence-gallery"
+            href="/evidence"
           >
             <span className="material-symbols-outlined text-[20px]">
               photo_library

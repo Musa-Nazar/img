@@ -1,10 +1,11 @@
+"use client";
 import Image from "next/image";
 import Link from "next/link";
 
 const Footer: React.FC = () => {
   const xml: React.ReactNode = (
     <footer
-      className="w-full bg-surface-container-low text-on-surface border-t border-surface-container shadow-[0_-1px_8px_rgba(0,0,0,0.02)]"
+      className="w-full bg-surface-container-low text-on-surface border-t border-surface-container shadow-[0_-1px_8px_rgba(0,0,0,0.02)] z-0"
       id="contact"
     >
       <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-8">
@@ -134,7 +135,10 @@ const Footer: React.FC = () => {
           </div>
         </div>
         <div className="mt-10 pt-6 border-t border-surface-container flex flex-col sm:flex-row items-center justify-between gap-4 text-on-surface-variant font-label-sm text-xs">
-          <p>© 2025 IMG Foundation. All institutional rights preserved.</p>
+          <p>
+            © {new Date().getFullYear()} IMG Foundation. All institutional
+            rights preserved.
+          </p>
           <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
             <Link
               className="hover:text-primary transition-colors min-h-[40px] flex items-center"

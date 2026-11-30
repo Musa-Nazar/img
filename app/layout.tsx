@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import { Suspense } from "react";
 
 export const metadata: Metadata = {
   title: "IMG Foundation",
@@ -30,7 +31,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full">
         <Navbar />
         {children}
-        <Footer />
+        <Suspense
+          fallback={
+            <p className="max-w-7xl text-center text-base lg:text-base font-headline-lg">
+              Loading Footer...
+            </p>
+          }
+        >
+          <Footer />
+        </Suspense>
       </body>
     </html>
   );

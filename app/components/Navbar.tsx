@@ -1,6 +1,7 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 const Navbar: React.FC = () => {
@@ -12,14 +13,19 @@ const Navbar: React.FC = () => {
     setIsNavbarOpen((prev: boolean) => !prev);
   };
 
+  // HANDLE LINK STATE
+  const pathname = usePathname();
+  const isHome = pathname === "/" || pathname.startsWith("/#");
+  const isEvidence = pathname === "/evidence";
+
   const xml: React.ReactNode = (
     <header className="sticky top-0 left-0 right-0 w-full z-50 bg-surface/95 backdrop-blur-xl border-b border-surface-container-high shadow-[0_1px_8px_rgba(0,0,0,0.03)] transition-all">
-      <div className="py-2 lg: py-0 lg:h-20 w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+      <div className="py-2 lg: py-0 lg:h-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3 flex-wrap lg:flex-nowrap">
         {/* <!-- Brand Logo --> */}
         <Link
           className="flex items-center gap-2 lg:gap-3 group text-left shrink-0"
           data-path="home"
-          href="#"
+          href="/"
         >
           <div className="w-8 h-8 lg:w-10 lg:h-10 rounded-xl  text-on-primary flex items-center justify-center  shrink-0 transition-transform group-hover:scale-105">
             <Image
@@ -42,38 +48,43 @@ const Navbar: React.FC = () => {
         {/* <!-- Desktop Nav --> */}
         <nav className="hidden xl:flex items-center gap-1">
           <Link
-            className="px-3 py-1.5 font-label-md bg-primary-container text-on-primary-container rounded-lg"
+            className={`px-3 py-1.5 font-label-md ${isHome ? "bg-primary-container text-on-primary-container" : "text-on-surface-variant hover:text-on-surface hover:bg-surface-container"}  rounded-lg`}
             data-path="home"
-            href="#"
+            href="/"
+            onClick={handleNavbarToggle}
           >
             Home
           </Link>
           <Link
             className="px-3 py-1.5 font-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg"
             data-path="reason"
-            href="#reason"
+            href="/#reason"
+            onClick={handleNavbarToggle}
           >
             Reason
           </Link>
           <Link
             className="px-3 py-1.5 font-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg"
             data-path="steps"
-            href="#steps"
+            href="/#steps"
+            onClick={handleNavbarToggle}
           >
             Steps
           </Link>
           <Link
             className="px-3 py-1.5 font-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg"
             data-path="forecast"
-            href="#forecast"
+            href="/#forecast"
+            onClick={handleNavbarToggle}
           >
             Forecast
           </Link>
           <Link
-            className="px-3 py-1.5 font-label-md text-primary font-semibold hover:bg-primary-fixed/40 transition-colors rounded-lg flex items-center gap-1"
-            href="#evidence-gallery"
+            className={`px-3 py-1.5 font-label-md ${isEvidence ? "bg-primary text-white" : "text-primary hover:bg-primary-fixed/40"} font-semibold  transition-colors rounded-lg flex items-center gap-1`}
+            href="/evidence"
+            onClick={handleNavbarToggle}
           >
-            <span className="material-symbols-outlined text-[16px]">
+            <span className="material-symbols-outlined text-[16px]!">
               photo_library
             </span>
             Gallery
@@ -134,32 +145,37 @@ const Navbar: React.FC = () => {
         >
           <div className="flex flex-col gap-1 max-w-lg mx-auto">
             <Link
-              className="min-h-[44px] flex items-center px-4 py-2 text-on-primary bg-primary rounded-lg font-label-md"
-              href="#"
+              className={`min-h-[44px] flex items-center px-4 py-2  ${isHome ? "bg-primary text-on-primary" : "text-on-surface hover:bg-surface-container"} rounded-lg font-label-md`}
+              href="/#"
+              onClick={handleNavbarToggle}
             >
               Home
             </Link>
             <Link
               className="min-h-[44px] flex items-center px-4 py-2 text-on-surface hover:bg-surface-container rounded-lg font-label-md"
-              href="#reason"
+              href="/#reason"
+              onClick={handleNavbarToggle}
             >
               01. Reason &amp; Catalysts
             </Link>
             <Link
               className="min-h-[44px] flex items-center px-4 py-2 text-on-surface hover:bg-surface-container rounded-lg font-label-md"
-              href="#steps"
+              href="/#steps"
+              onClick={handleNavbarToggle}
             >
               02. Steps &amp; Interventions
             </Link>
             <Link
               className="min-h-[44px] flex items-center px-4 py-2 text-on-surface hover:bg-surface-container rounded-lg font-label-md"
-              href="#forecast"
+              href="/#forecast"
+              onClick={handleNavbarToggle}
             >
               03. Forecast &amp; Policy
             </Link>
             <Link
-              className="min-h-[44px] flex items-center gap-2 px-4 py-2 text-primary font-semibold bg-primary-fixed/30 hover:bg-primary-fixed/50 rounded-lg font-label-md"
-              href="#evidence-gallery"
+              className={`min-h-[44px] flex items-center gap-2 px-4 py-2 ${isEvidence ? "bg-primary text-on-primary" : "text-primary font-semibold bg-primary-fixed/30 hover:bg-primary-fixed/50"}  rounded-lg font-label-md`}
+              href="/evidence"
+              onClick={handleNavbarToggle}
             >
               <span className="material-symbols-outlined text-[18px]">
                 photo_library
