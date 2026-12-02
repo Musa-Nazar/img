@@ -4,7 +4,7 @@ import Link from "next/link";
 
 const notFound: React.FC = () => {
   return (
-    <main className="w-full fixed h-[100dvh] bg-white top-0 left-0 z-100 pt-25 no-scroll-page">
+    <main className="w-full fixed h-dvh bg-white top-0 left-0 z-100 pt-25 no-scroll-page">
       <div className="w-125 max-w-[95%] mx-auto ">
         <div className="flex justify-center items-center">
           <SearchX

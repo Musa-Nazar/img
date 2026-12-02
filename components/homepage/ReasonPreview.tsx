@@ -18,8 +18,8 @@ const ReasonPreview: React.FC = () => {
           <h2 className="font-headline-lg text-2xl sm:text-3xl lg:text-headline-lg text-on-surface font-serif">
             01. REASON
           </h2>
-          <p className="font-headline-sm text-base sm:text-xl text-on-surface-variant font-serif">
-            Three Decades of Experience Confronting Perennial Societal Crises
+          <p className="font-headline-sm text-base sm:text-xl text-on-surface-variant font-serif sentence-case">
+            AREN’T WE TIRED OF SEEING CHILDREN ON THE STREETS?
           </p>
         </div>
         {/* <!-- Core Narrative Card (Split Editorial) --> */}
