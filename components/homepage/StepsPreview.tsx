@@ -21,109 +21,171 @@ const StepsPreview: React.FC = () => {
               02. STEPS
             </h2>
             <p className="font-headline-sm text-base sm:text-xl text-on-surface-variant font-serif">
-              Concrete Ground-Level Interventions &amp; Unraveling Myths (2019
-              MORAC Discourse)
+              TALKING ABOUT THE PROBLEM ISN’T ENOUGH. WHAT HAVE WE DONE ABOUT
+              IT?
+            </p>
+            <p className="font-headline-sm text-base sm:text-xl text-on-surface-variant font-serif italic">
+              Awareness is important. But awareness without action changes very
+              little.
             </p>
           </div>
           {/* <!-- 4 Core Interventions Cards Grid --> */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {/* <!-- Intervention 1 --> */}
-            <div className="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-surface-container-high/60 flex flex-col justify-between gap-4">
-              <div className="flex flex-col gap-3">
-                <div className="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center shadow-sm">
-                  <span className="material-symbols-outlined text-[24px]">
-                    child_care
-                  </span>
+          <div className="space-y-2">
+            <p className="font-headline-sm text-base sm:text-xl text-on-surface-variant font-serif">
+              Through their different platforms, the initiators of IMG
+              Foundation have taken practical steps towards addressing issues
+              affecting
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              {/* <!-- Intervention 1 --> */}
+              <div className="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-surface-container-high/60 flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-3">
+                  <div className="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center shadow-sm">
+                    <span className="material-symbols-outlined text-[24px]">
+                      child_care
+                    </span>
+                  </div>
+                  <h3 className="font-headline-sm text-lg text-on-surface font-serif font-semibold">
+                    Vulnerable Children Protection &amp; Victims Of Crisis
+                  </h3>
+                  <p className="font-body-sm text-on-surface-variant leading-relaxed">
+                    Immediate life-sustenance, emergency dry rations, physical
+                    safety verification, and formal re-integration into
+                    mainstream foundational education.
+                  </p>
                 </div>
-                <h3 className="font-headline-sm text-lg text-on-surface font-serif font-semibold">
-                  Vulnerable Children Protection &amp; Relief
-                </h3>
-                <p className="font-body-sm text-on-surface-variant leading-relaxed">
-                  Immediate life-sustenance, emergency dry rations, physical
-                  safety verification, and formal re-integration into mainstream
-                  foundational education.
-                </p>
+                <div className="pt-2 bg-surface-container-low p-2.5 rounded font-label-sm text-on-surface font-medium flex items-center gap-1.5">
+                  <span className="material-symbols-outlined text-primary text-[18px]!">
+                    verified
+                  </span>
+                  <span>Over 4,200 kids screened</span>
+                </div>
               </div>
-              <div className="pt-2 bg-surface-container-low p-2.5 rounded font-label-sm text-on-surface font-medium flex items-center gap-1.5">
-                <span className="material-symbols-outlined text-primary text-[18px]!">
-                  verified
-                </span>
-                <span>Over 4,200 kids screened</span>
+              {/* <!-- Intervention 2 --> */}
+              <div className="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-surface-container-high/60 flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-3">
+                  <div className="w-12 h-12 rounded-lg bg-secondary text-on-secondary flex items-center justify-center shadow-sm">
+                    <span className="material-symbols-outlined text-[24px]">
+                      precision_manufacturing
+                    </span>
+                  </div>
+                  <h3 className="font-headline-sm text-lg text-on-surface font-serif font-semibold">
+                    Indigent & Displaced Women
+                  </h3>
+                  <p className="font-body-sm text-on-surface-variant leading-relaxed">
+                    Hands-on vocational sewing and micro-enterprise kits to
+                    ensure displaced mothers can self-fund child upbringing
+                    without child labor.
+                  </p>
+                </div>
+                <div className="pt-2 bg-surface-container-low p-2.5 rounded font-label-sm text-on-surface font-medium flex items-center gap-1.5">
+                  <span className="material-symbols-outlined text-secondary text-[18px]!">
+                    workspace_premium
+                  </span>
+                  <span>Vocational sewing cohorts</span>
+                </div>
+              </div>
+              {/* <!-- Intervention 3 --> */}
+              <div className="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-surface-container-high/60 flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-3">
+                  <div className="w-12 h-12 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-sm">
+                    <span className="material-symbols-outlined text-[24px]">
+                      school
+                    </span>
+                  </div>
+                  <h3 className="font-headline-sm text-lg text-on-surface font-serif font-semibold">
+                    Literacy Classes in IDP Camps
+                  </h3>
+                  <p className="font-body-sm text-on-surface-variant leading-relaxed">
+                    Targeted camp-based foundational reading, basic numeracy,
+                    trauma counseling, and preparation for official primary
+                    certification.
+                  </p>
+                </div>
+                <div className="pt-2 bg-surface-container-low p-2.5 rounded font-label-sm text-on-surface font-medium flex items-center gap-1.5">
+                  <span className="material-symbols-outlined text-primary text-[18px]!">
+                    menu_book
+                  </span>
+                  <span>Camp classrooms sustained</span>
+                </div>
+              </div>
+              {/* <!-- Intervention 4 --> */}
+              <div className="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-surface-container-high/60 flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-3">
+                  <div className="w-12 h-12 rounded-lg bg-tertiary text-on-tertiary flex items-center justify-center shadow-sm">
+                    <span className="material-symbols-outlined text-[24px]">
+                      clean_hands
+                    </span>
+                  </div>
+                  <h3 className="font-headline-sm text-lg text-on-surface font-serif font-semibold">
+                    Menstrual Hygiene Interventions
+                  </h3>
+                  <p className="font-body-sm text-on-surface-variant leading-relaxed">
+                    Essential dignity health kits and adolescent reproductive
+                    wellness education, breaking stigmatization and school
+                    dropouts among vulnerable girls.
+                  </p>
+                </div>
+                <div className="pt-2 bg-surface-container-low p-2.5 rounded font-label-sm text-on-surface font-medium flex items-center gap-1.5">
+                  <span className="material-symbols-outlined text-secondary text-[18px]!">
+                    favorite
+                  </span>
+                  <span>Adolescent dignity kits</span>
+                </div>
               </div>
             </div>
-            {/* <!-- Intervention 2 --> */}
-            <div className="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-surface-container-high/60 flex flex-col justify-between gap-4">
-              <div className="flex flex-col gap-3">
-                <div className="w-12 h-12 rounded-lg bg-secondary text-on-secondary flex items-center justify-center shadow-sm">
-                  <span className="material-symbols-outlined text-[24px]">
-                    precision_manufacturing
-                  </span>
-                </div>
-                <h3 className="font-headline-sm text-lg text-on-surface font-serif font-semibold">
-                  Indigent Displaced Women Status
-                </h3>
-                <p className="font-body-sm text-on-surface-variant leading-relaxed">
-                  Hands-on vocational sewing and micro-enterprise kits to ensure
-                  displaced mothers can self-fund child upbringing without child
-                  labor.
-                </p>
-              </div>
-              <div className="pt-2 bg-surface-container-low p-2.5 rounded font-label-sm text-on-surface font-medium flex items-center gap-1.5">
-                <span className="material-symbols-outlined text-secondary text-[18px]!">
-                  workspace_premium
-                </span>
-                <span>Vocational sewing cohorts</span>
-              </div>
-            </div>
-            {/* <!-- Intervention 3 --> */}
-            <div className="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-surface-container-high/60 flex flex-col justify-between gap-4">
-              <div className="flex flex-col gap-3">
-                <div className="w-12 h-12 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-sm">
-                  <span className="material-symbols-outlined text-[24px]">
-                    school
-                  </span>
-                </div>
-                <h3 className="font-headline-sm text-lg text-on-surface font-serif font-semibold">
-                  Literacy Classes in IDP Camps
-                </h3>
-                <p className="font-body-sm text-on-surface-variant leading-relaxed">
-                  Targeted camp-based foundational reading, basic numeracy,
-                  trauma counseling, and preparation for official primary
-                  certification.
-                </p>
-              </div>
-              <div className="pt-2 bg-surface-container-low p-2.5 rounded font-label-sm text-on-surface font-medium flex items-center gap-1.5">
-                <span className="material-symbols-outlined text-primary text-[18px]!">
-                  menu_book
-                </span>
-                <span>Camp classrooms sustained</span>
-              </div>
-            </div>
-            {/* <!-- Intervention 4 --> */}
-            <div className="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-surface-container-high/60 flex flex-col justify-between gap-4">
+
+            {/* INTERVENTION 5 */}
+            <div className="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-surface-container-high/60 flex flex-col justify-between gap-4 mt-3">
               <div className="flex flex-col gap-3">
                 <div className="w-12 h-12 rounded-lg bg-tertiary text-on-tertiary flex items-center justify-center shadow-sm">
                   <span className="material-symbols-outlined text-[24px]">
-                    clean_hands
+                    handyman
                   </span>
                 </div>
                 <h3 className="font-headline-sm text-lg text-on-surface font-serif font-semibold">
-                  Menstrual Hygiene Interventions
+                  SKILLS ACQUISITION AND EMPOWERMENT
                 </h3>
                 <p className="font-body-sm text-on-surface-variant leading-relaxed">
-                  Essential dignity health kits and adolescent reproductive
-                  wellness education, breaking stigmatization and school
-                  dropouts among vulnerable girls.
+                  Practical vocational training, market-ready toolkits,
+                  financial literacy mentorship, and seed capital linkage for
+                  sustainable economic self-reliance
                 </p>
               </div>
               <div className="pt-2 bg-surface-container-low p-2.5 rounded font-label-sm text-on-surface font-medium flex items-center gap-1.5">
                 <span className="material-symbols-outlined text-secondary text-[18px]!">
-                  favorite
+                  work
                 </span>
-                <span>Adolescent dignity kits</span>
+                <span>Starter Trade Toolkits</span>
               </div>
             </div>
           </div>
+
+          <p className="bg-surface-container-lowest rounded-xl p-6 sm:p-8 shadow-sm border border-surface-container-high/60  font-body-lg text-sm sm:text-base text-on-surface leading-relaxed">
+            <span className="px-2.5 py-1 rounded bg-primary text-on-primary font-label-sm font-semibold uppercase inline-block mb-2 text-base">
+              The ALMAJIRI PRACTICE
+            </span>
+            <br />
+            Amidst growing concerns that the practice contributes to the
+            increasing number of OUT-OF-SCHOOL CHILDREN, we recognised the need
+            to go beyond assumptions, myths and misconceptions. So, rather than
+            simply discuss the problem, we brought the stakeholders to the
+            table.
+            <br />
+            <span className="block sentence-case mt-1">
+              In 2019, a STAKEHOLDERS’ TOWN HALL MEETING was convened, bringing
+              together major ISLAMIC RELIGIOUS LEADERS and other stakeholders to
+              examine the issues surrounding the practice and discuss a WAY
+              FORWARD. <span className="uppercase">B</span>ecause when an issue
+              affects an entire generation, the conversation cannot be left to
+              assumptions. But even with these interventions and conversations,
+              one important question remains:
+            </span>
+            <span className="block mt-1 italic">
+              Are we doing enough to address what is coming?
+            </span>
+          </p>
+
           {/* <!-- Featured Historic Discourse: The 2019 MORAC Town Hall with IMAGE_39 and IMAGE_20 --> */}
           <div className="bg-surface-container-lowest rounded-xl p-6 sm:p-8 shadow-sm border border-surface-container-high/60 flex flex-col gap-8">
             <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">

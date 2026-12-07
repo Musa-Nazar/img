@@ -19,7 +19,11 @@ const ReasonPreview: React.FC = () => {
             01. REASON
           </h2>
           <p className="font-headline-sm text-base sm:text-xl text-on-surface-variant font-serif">
-            Three Decades of Experience Confronting Perennial Societal Crises
+            AREN’T WE TIRED OF SEEING CHILDREN ON THE STREETS?
+          </p>
+          <p className="font-headline-sm text-sm sm:text-xl text-on-surface-variant font-serif italic">
+            We are. And we believe it’s time we started asking the difficult
+            questions.
           </p>
         </div>
         {/* <!-- Core Narrative Card (Split Editorial) --> */}
@@ -33,26 +37,38 @@ const ReasonPreview: React.FC = () => {
                 Institutional Witness
               </span>
             </div>
+
             <p className="font-body-lg text-base sm:text-body-lg text-on-surface leading-relaxed">
-              The Team Lead and Board of Trustees (BOT) of IMG possess over
-              three decades of multifaceted experience across diverse human
-              endeavors: Humanitarian Engagements, Peacebuilding, Education,
-              Banking &amp; Finance, Business, Entertainment, Public Service,
-              Entrepreneurship, and Mentoring.
+              <span className="sentence-case block">
+                With over three decades of collective experience across diverse
+                fields of human endeavour, the Team Lead and Board of
+                Trustees&nbsp;
+                <span className="uppercase">(BOT)</span> members of IMG
+                Foundation have witnessed, participated in and contributed to
+                developments across HUMANITARIAN ENGAGEMENTS, PEACEBUILDING,
+                EDUCATION, BANKING & FINANCE polo, ENTERTAINMENT, PUBLIC
+                SERVICE, ENTREPRENEURSHIP and MENTORING.
+              </span>
             </p>
-            <div className="p-5 rounded-lg bg-surface-container-low border-l-4 border-primary text-on-surface-variant font-body-md italic leading-relaxed">
-              “Yet across these decades, a peculiar, perennial challenge
-              emerged: rapidly increasing numbers of juvenile delinquents
-              stemming directly from out-of-school children, Almajiri practices,
-              and the alarming abdication of parental responsibilities.”
+            <div className="p-5 rounded-lg bg-surface-container-low border-l-4 border-primary text-on-surface-variant font-body-md italic leading-relaxed sentence-case">
+              “Yet, amidst these years of experience and engagement, one
+              peculiar and perennial challenge has continued to demand
+              attention: the increasing number of JUVENILE DELINQUENTS.”
             </div>
             <p className="font-body-md text-on-surface-variant leading-relaxed">
-              What was once regarded as an informal spiritual apprenticeship
-              model has gradually degraded into an unchecked pipeline of
-              disenfranchisement. The abandonment of children to street begging,
-              without shelter, basic nutrition, or parental oversight, has
-              fueled generational trauma and heightened vulnerability to
-              regional civil insecurity.
+              <span className="block sentence-case">
+                A challenge closely connected to OUT-OF-SCHOOL CHILDREN, the
+                ALMAJIRI PRACTICE and the ABDICATION OF PARENTAL
+                RESPONSIBILITIES.
+              </span>
+              <span className="block sentence-case">
+                But here’s the question: What happens when the very children
+                society should be protecting become a growing concern for that
+                same society?
+              </span>
+              <span className="block sentence-case">
+                We believe looking away is no longer an option
+              </span>
             </p>
           </div>
           {/* <!-- 3 Insight Tiles Stack --> */}

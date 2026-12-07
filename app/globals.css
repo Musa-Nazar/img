@@ -172,3 +172,11 @@
     --foreground: #ededed;
   }
 }
+
+/* SENTENCE CASE */
+.sentence-case {
+  text-transform: lowercase;
+}
+.sentence-case::first-letter {
+  text-transform: uppercase;
+}
