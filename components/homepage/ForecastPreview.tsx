@@ -19,14 +19,27 @@ const ForecastPreview: React.FC = () => {
             03. FORECAST
           </h2>
           <p className="font-headline-sm text-base sm:text-xl text-on-surface-variant font-serif">
-            Resource Competition, Emerging Threats, and Policy Roadmaps
+            WHAT HAPPENS IF WE CONTINUE TO LOOK AWAY?
+          </p>
+          <p className="font-headline-sm text-sm sm:text-xl text-on-surface-variant font-serif italic">
+            The numbers are growing. And the consequences could be far more
+            devastating than many realise.
           </p>
         </div>
         {/* <!-- Problem Landscape: 6 Compounding Threats Grid --> */}
         <div className="flex flex-col gap-4">
-          <h3 className="font-headline-sm text-xl text-on-surface font-serif">
-            The Escalating Vulnerability Matrix
-          </h3>
+          <div>
+            <h3 className="font-headline-sm text-2xl text-on-surface font-serif">
+              Escallating Matrix
+            </h3>
+            <h3 className="font-headline-sm text-base text-on-surface font-serif italic">
+              A growing population, coupled with increasing competition for
+              scarce resources, continues to create conditions that can worsen
+              the challenges confronting our children and society. Among the
+              issues demanding urgent attention are:
+            </h3>
+          </div>
+
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             <div className="bg-surface-container-lowest p-5 rounded-xl shadow-sm border border-surface-container-high/60 flex flex-col gap-2">
               <div className="flex items-center gap-2 text-error">
@@ -117,6 +130,35 @@ const ForecastPreview: React.FC = () => {
             </div>
           </div>
         </div>
+
+        <p className="bg-surface-container-lowest rounded-xl p-6 sm:p-8 shadow-sm border border-surface-container-high/60  font-body-lg text-sm sm:text-base text-on-surface leading-relaxed">
+          <span className="px-2.5 py-1 rounded bg-primary text-on-primary font-label-sm font-semibold uppercase inline-block mb-2 text-base">
+            IMG Forecast
+          </span>
+          <br />
+          <span className="block sentence-case">
+            These are not isolated concerns that can be wished away. They demand
+            deliberate attention, collective responsibility and sustainable
+            interventions. <span className="uppercase">T</span>here is an URGENT
+            NEED to pursue IMPLEMENTABLE LEGISLATIVE AND GOVERNMENT POLICIES
+            that address the root causes of these challenges.
+          </span>
+          <span className="block sentence-case">
+            At the same time, the GENERAL PUBLIC must be enlightened to expose
+            and correct the ignorance surrounding our RELIGIOUS AND
+            CONSTITUTIONAL OBLIGATIONS. <span className="uppercase">B</span>
+            ecause the responsibility of protecting children cannot rest on
+            government alone. Parents, religious institutions, community
+            leaders, stakeholders and the general public all have a role to
+            play.
+          </span>
+          <span className="block sentence-case">
+            The question is no longer whether these challenges exist. The
+            question is whether we are prepared to confront them before another
+            generation pays the price.
+          </span>
+        </p>
+
         {/* <!-- Section 3 Highlight Feature using IMAGE_5 and IMAGE_18 --> */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* <!-- IMAGE_5 --> */}
